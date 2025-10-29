@@ -1,0 +1,34 @@
+{
+    "name": "nicolasaoyama/gerenciador-cursos",
+    "description": "Projeto para buscar cursos no site da Alura feito com o intuito de aprender composer",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Alura\\BuscadorDeCursos\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Nicolas Aoyama",
+            "email": "nicolasyuj@hotmail.com"
+        }
+    ],
+    "require": {
+        "guzzlehttp/guzzle": "^7.10",
+        "symfony/dom-crawler": "^7.3.3",
+        "symfony/css-selector": "^7.3"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.4",
+        "squizlabs/php_codesniffer": "^4.0",
+        "phan/phan": "^5.5"
+    },
+    "scripts": {
+        "cs": "phpcs --standard=PSR12 src/",
+        "phan": "phan --allow-polyfill-parser",   
+	    "check": [
+	        "@phan",
+	        "@cs"
+	    ]
+    }
+}
